@@ -1,0 +1,93 @@
+{
+  "title": "Oxford → Scotland → Arran → Oxford",
+  "subtitle": "A multimodal rail, ferry & bus loop",
+  "country": "GB",
+  "region": "United Kingdom",
+  "overnights": ["Edinburgh", "Aviemore", "Pitlochry", "Lochranza", "Carlisle"],
+  "legs": [
+    {
+      "mode": "rail",
+      "name": "Oxford → Edinburgh (via York)",
+      "operator": "CrossCountry",
+      "note": "Non-stop intent; routed up the Midland & East Coast lines via York.",
+      "waypoints": ["Oxford", "Banbury", "Leamington Spa", "Coventry", "Birmingham New Street", "Derby", "Chesterfield", "Sheffield", "Doncaster", "York", "Darlington", "Durham", "Newcastle", "Berwick-upon-Tweed", "Edinburgh"]
+    },
+    {
+      "mode": "rail",
+      "name": "Edinburgh → Aviemore (Highland Main Line)",
+      "operator": "ScotRail",
+      "note": "Via the Forth, Fife and Perth, then up through the Cairngorms.",
+      "waypoints": ["Edinburgh", "Haymarket", "Inverkeithing", "Kirkcaldy", "Ladybank", "Perth", "Dunkeld & Birnam", "Pitlochry", "Blair Atholl", "Dalwhinnie", "Newtonmore", "Kingussie", "Aviemore"]
+    },
+    {
+      "mode": "rail",
+      "name": "Aviemore → Pitlochry",
+      "operator": "ScotRail",
+      "note": "Back down the Highland Main Line to the fish-ladder town.",
+      "waypoints": ["Aviemore", "Kingussie", "Newtonmore", "Dalwhinnie", "Blair Atholl", "Pitlochry"]
+    },
+    {
+      "mode": "rail",
+      "name": "Pitlochry → Glasgow (not stopping Glasgow)",
+      "operator": "ScotRail",
+      "note": "Via Perth and the Stirling line into Glasgow Queen Street.",
+      "waypoints": ["Pitlochry", "Dunkeld & Birnam", "Perth", "Gleneagles", "Dunblane", "Stirling", "Larbert", "Glasgow Queen Street"]
+    },
+    {
+      "mode": "rail",
+      "name": "Glasgow → Ardrossan Harbour",
+      "operator": "ScotRail",
+      "note": "Ayrshire Coast Line from Glasgow Central.",
+      "waypoints": ["Glasgow Central", "Paisley Gilmour Street", "Johnstone", "Kilwinning", "Ardrossan South Beach", "Ardrossan Harbour"]
+    },
+    {
+      "mode": "ferry",
+      "name": "Ardrossan → Brodick (Isle of Arran)",
+      "operator": "CalMac",
+      "note": "Firth of Clyde crossing.",
+      "waypoints": ["Ardrossan Harbour Pier", "Brodick"]
+    },
+    {
+      "mode": "bus",
+      "name": "Brodick → Lochranza",
+      "operator": "Arran Coaches (bus 324)",
+      "note": "Up the east coast road past Corrie & Sannox to the distillery/hostel town.",
+      "waypoints": ["Brodick", "Corrie", "Sannox", "Lochranza"]
+    },
+    {
+      "mode": "bus",
+      "name": "Lochranza → Brodick (return)",
+      "operator": "Arran Coaches (bus 324)",
+      "note": "Return down the east coast road.",
+      "waypoints": ["Lochranza", "Sannox", "Corrie", "Brodick"]
+    },
+    {
+      "mode": "ferry",
+      "name": "Brodick → Ardrossan (return)",
+      "operator": "CalMac",
+      "note": "Back across the Firth of Clyde.",
+      "waypoints": ["Brodick", "Ardrossan Harbour Pier"]
+    },
+    {
+      "mode": "rail",
+      "name": "Ardrossan Harbour → Glasgow",
+      "operator": "ScotRail",
+      "note": "Ayrshire Coast Line back to Glasgow Central.",
+      "waypoints": ["Ardrossan Harbour", "Ardrossan South Beach", "Kilwinning", "Johnstone", "Paisley Gilmour Street", "Glasgow Central"]
+    },
+    {
+      "mode": "rail",
+      "name": "Glasgow → Carlisle",
+      "operator": "Avanti / ScotRail",
+      "note": "West Coast Main Line via Motherwell and Lockerbie.",
+      "waypoints": ["Glasgow Central", "Motherwell", "Carstairs", "Lockerbie", "Carlisle"]
+    },
+    {
+      "mode": "rail",
+      "name": "Carlisle → Oxford",
+      "operator": "Avanti / CrossCountry",
+      "note": "Down the West Coast Main Line, then CrossCountry via Birmingham.",
+      "waypoints": ["Carlisle", "Preston", "Crewe", "Birmingham New Street", "Coventry", "Leamington Spa", "Banbury", "Oxford"]
+    }
+  ]
+}

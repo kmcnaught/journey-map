@@ -1,0 +1,8 @@
+{
+  "Edinburgh": {"lat": 55.95210, "lon": -3.18826, "source": "Edinburgh Waverley"},
+  "Ardrossan Harbour Pier": {"lat": 55.64065, "lon": -4.82490, "source": "CalMac ferry terminal"},
+  "Brodick": {"lat": 55.57667, "lon": -5.13972, "source": "Brodick ferry terminal, Arran"},
+  "Corrie": {"lat": 55.64900, "lon": -5.16300, "source": "Corrie, Arran"},
+  "Sannox": {"lat": 55.66400, "lon": -5.15400, "source": "Sannox, Arran"},
+  "Lochranza": {"lat": 55.70722, "lon": -5.29583, "source": "Lochranza, Arran"}
+}
